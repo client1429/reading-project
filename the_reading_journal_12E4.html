@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Reading Journal | Grade 12E4</title>
+<style>
+:root{--navy:#17283B;--cream:#F4F0E8;--gold:#B8945B;--ink:#263445;--muted:#667085;--white:#fff;--line:#e5dfd4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.7}
+header{background:var(--navy);color:white;padding:58px 22px 48px;text-align:center;border-bottom:5px solid var(--gold)}
+.kicker{letter-spacing:4px;text-transform:uppercase;color:#d8c19b;font-size:12px;font-weight:bold}
+header h1{font-family:Georgia,serif;font-size:clamp(35px,6vw,62px);line-height:1.1;margin:14px 0}
+header p{color:#e3e8ed;margin:8px 0}.tagline{font-family:Georgia,serif;font-style:italic;font-size:18px}
+nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 14px;box-shadow:0 3px 12px #17283b0c}
+nav button{border:0;background:transparent;color:var(--navy);font-weight:bold;padding:10px 13px;border-radius:5px;cursor:pointer;font-size:13px}
+nav button:hover,nav button.active{background:var(--navy);color:white}
+main{max-width:1080px;margin:34px auto;padding:0 20px 60px}
+.page{display:none}.page.active{display:block}
+.intro{background:#fff;padding:30px;border-left:5px solid var(--gold);border-radius:8px;margin-bottom:26px}
+h2,h3{font-family:Georgia,serif;color:var(--navy);line-height:1.3}
+h2{font-size:27px;margin:0 0 12px}h3{font-size:19px;margin:25px 0 10px}
+.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:18px;margin-top:24px}
+.card{background:#fff;padding:22px;border:1px solid var(--line);border-radius:9px;display:flex;flex-direction:column;min-height:210px}
+.card .num{color:var(--gold);font-weight:bold;letter-spacing:2px;font-size:12px}
+.card h3{margin:9px 0;font-size:18px}.card p{color:var(--muted);font-size:14px;flex:1}
+.card button,.home-btn{background:var(--navy);color:#fff;border:0;border-radius:5px;padding:11px 15px;font-weight:bold;cursor:pointer;text-align:left}
+.card button:hover,.home-btn:hover{background:#294663}
+.article-head{background:var(--navy);color:#fff;padding:30px;border-radius:9px;margin-bottom:22px}
+.article-head h2{color:#fff;font-size:clamp(23px,4vw,34px);margin:10px 0}
+.article-head p{color:#e0e5eb;margin:4px 0}
+.section{background:#fff;padding:23px 26px;border:1px solid var(--line);border-radius:8px;margin:15px 0}
+.section h3{margin-top:0;border-bottom:1px solid var(--line);padding-bottom:10px}
+.section ol,.section ul{padding-left:23px}.section li{margin:7px 0}
+.quote{background:#faf7f1;border-left:4px solid var(--gold);padding:14px 17px;margin:14px 0;border-radius:0 6px 6px 0}
+.quote blockquote{font-family:Georgia,serif;font-size:17px;font-style:italic;color:var(--navy);margin:0 0 7px}
+.quote p{margin:0;font-size:14px;color:var(--muted)}
+footer{text-align:center;background:var(--navy);color:#dce2e8;padding:25px 15px;font-size:13px}
+.small{font-size:13px;color:var(--muted)}
+@media(max-width:600px){header{padding:42px 16px}nav{justify-content:flex-start}nav button{font-size:12px;padding:9px}.section{padding:18px}.intro{padding:22px}}
+@media print{nav,.home-btn,.card button{display:none!important}.page{display:block!important;page-break-after:always}.section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+ <div class="kicker">Grade 12E4 · 2026</div>
+ <h1>THE READING JOURNAL</h1>
+ <p class="tagline">Read beyond the words. Think beyond the page.</p>
+ <p>A collection of ideas, evidence, and reflections</p>
+</header>
+<nav id="nav">
+ <button class="active" data-page="home">HOME</button>
+ <button data-page="article1">READING 01</button>
+ <button data-page="article2">READING 02</button>
+ <button data-page="article3">READING 03</button>
+ <button data-page="article4">READING 04</button>
+ <button data-page="article5">READING 05</button>
+</nav>
+<main>
+<section class="page active" id="home">
+ <div class="intro">
+  <div class="eyebrow">Welcome to our journal</div>
+  <h2>Ideas become insight through reading.</h2>
+  <p>This journal brings together five articles about sports, mental health, technology, and music. Each reading includes pre-reading questions, expectations, author influence, an evidence log, and personal reflections.</p>
+  <p class="small">Choose a reading below or use the navigation bar to explore the collection.</p>
+ </div>
+ <div class="eyebrow">The reading collection</div>
+ <div class="cards">
+  <article class="card"><span class="num">READING 01 · 2019</span><h3>Playing Teen Sports May Protect From Some Damages Of Childhood Trauma</h3><p>How team sports may support the mental health of teenagers who have experienced adversity.</p><button onclick="showPage('article1')">Explore article →</button></article>
+  <article class="card"><span class="num">READING 02 · 2017</span><h3>The Pros and Cons of Youth Sports Aren't Only Physical</h3><p>A balanced look at the psychological benefits and risks of youth sports.</p><button onclick="showPage('article2')">Explore article →</button></article>
+  <article class="card"><span class="num">READING 03 · 2022</span><h3>Training the GOAT</h3><p>Tom Brady, Alex Guerrero, and the debate around holistic athletic training.</p><button onclick="showPage('article3')">Explore article →</button></article>
+  <article class="card"><span class="num">READING 04 · 2018</span><h3>Screen Addiction Among Teens: Is There Such A Thing?</h3><p>What healthy technology use looks like and why experts debate the word addiction.</p><button onclick="showPage('article4')">Explore article →</button></article>
+  <article class="card"><span class="num">READING 05 · 2026</span><h3>How TikTok Changed Our Musical World</h3><p>How short-form video and social media have reshaped the music industry.</p><button onclick="showPage('article5')">Explore article →</button></article>
+ </div>
+ <div class="section" style="margin-top:25px"><h3>About this project</h3><p><strong>THE READING JOURNAL</strong> is a learning project by Grade 12E4. It is designed to practise close reading, identify reliable evidence, question an author's ideas, and connect reading to real life.</p></div>
+</section>
+
+<section class="page" id="article1">
+ <div class="article-head"><div class="eyebrow">Reading 01 · 2019</div><h2>Playing Teen Sports May Protect From Some Damages Of Childhood Trauma</h2><p>By Susie Neilson · 2019</p></div>
+ <div class="section"><h3>ARTICLE OVERVIEW</h3><p>Research discussed in this article suggests that playing team sports during adolescence may reduce the long-term likelihood of depression and anxiety among young people who have experienced adverse childhood experiences (ACEs). The study followed 9,668 adolescents for 14 years. However, access to organized sports is unequal, and the findings show an association rather than proof that sports alone cause better mental health.</p></div>
+ <div class="section"><h3>1. PRE-READING QUESTIONS</h3><ol><li>Can team sports support mental health as well as physical health?</li><li>How might teammates and coaches help a teenager who has experienced difficult events?</li><li>Do all children have equal access to organized sports?</li></ol></div>
+ <div class="section"><h3>2. EXPECTATIONS</h3><ul><li>I expect the article to explain how team sports may support young people's emotional well-being.</li><li>I expect research evidence about childhood trauma and later mental health.</li><li>I also expect the article to discuss barriers such as the cost of joining a team.</li></ul></div>
+ <div class="section"><h3>3. AUTHOR'S INFLUENCE</h3><p>Susie Neilson uses research findings and expert comments to explain the relationship between youth sports and mental health. By including researchers such as Dr. Molly Easterlin and Christina Bethell, she gives the article a scientific perspective. She also discusses the high cost of sports, which encourages readers to think about fairness and access, not only the benefits of exercise.</p></div>
+ <div class="section"><h3>4. IN-TEXT EVIDENCE LOG</h3>
+  <div class="quote"><h3>5. QUOTE 1</h3><blockquote>“Participation in team sports as a young person can significantly reduce the long-term likelihood of depression and anxiety for people with childhood trauma.”</blockquote><p><strong>Analysis:</strong> This is the central finding. It suggests that team sports may offer emotional and social support to young people who have faced difficult experiences.</p></div>
+  <div class="quote"><h3>6. QUOTE 2</h3><blockquote>“the growing cost of youth team sports means that they can be off-limits to those who may need them most, kids living in poverty.”</blockquote><p><strong>Analysis:</strong> The quote highlights inequality. The children who could benefit may be unable to afford fees, equipment, or travel.</p></div>
+  <div class="quote"><h3>7. QUOTE 3</h3><blockquote>“There may be something powerful about that team environment”</blockquote><p><strong>Analysis:</strong> A team can create belonging, friendship, shared goals, and positive relationships with adults.</p></div>
+  <div class="quote"><h3>8. QUOTE 4</h3><blockquote>“those who may need [sports] most are less likely to have access to [them].”</blockquote><p><strong>Analysis:</strong> This reinforces the gap between the potential benefits of sports and the unequal opportunities available to young people.</p></div>
+  <div class="quote"><h3>9. QUOTE 5</h3><blockquote>“could be a low-hanging fruit to address mental health outcomes”</blockquote><p><strong>Analysis:</strong> The idea is that accessible team sports may be a practical way to support youth mental health, alongside other forms of care.</p></div>
+ </div>
+ <div class="section"><h3>10. POST-READING REFLECTIONS</h3><p>The article helped me see that sports can offer more than physical fitness. A supportive team may help teenagers feel accepted and connected. At the same time, sports should be affordable and inclusive so that these opportunities are not limited to wealthy families.</p></div>
+ <div class="section"><h3>11. THEMES</h3><ul><li>Teen mental health and childhood adversity.</li><li>Belonging, teamwork, and social support.</li><li>Economic inequality and access to opportunities.</li><li>The role of schools and communities in prevention.</li></ul></div>
+ <div class="section"><h3>12. CHALLENGE TO THE TEXT</h3><ul><li>The study shows a relationship, but it cannot prove that sports alone caused the better outcomes.</li><li>Other factors, such as family support, safe environments, and income, may also affect mental health.</li><li>Not every teenager enjoys team sports, so other supportive activities should also be available.</li></ul></div>
+ <div class="section"><h3>13. CONNECTION TO REAL LIFE</h3><p>In real life, joining a school team can help students make friends, learn cooperation, and manage stress. Schools could offer low-cost clubs and equipment loans so that students from different backgrounds can participate. Students who do not enjoy competitive sports should still have access to music, arts, and other group activities.</p></div>
+ <div class="section"><h3>14. CHARACTER ANALYSIS SUMMARY</h3><p>This is a nonfiction article, so the key people are real researchers and experts. Dr. Molly Easterlin is connected to the study of sports and childhood adversity. Christina Bethell emphasizes the importance of family connection, safety, and support. Susie Neilson acts as the journalist who brings the research and different perspectives together.</p></div>
+ <div class="section"><h3>15. FINAL REFLECTION</h3><p>My main lesson is that a team can provide emotional support as well as exercise. However, the benefits of sports should be available to every young person, regardless of family income. Communities should make youth activities welcoming, safe, and affordable.</p></div>
+ <button class="home-btn" onclick="showPage('home')">← Back to collection</button>
+</section>
+
+<section class="page" id="article2">
+ <div class="article-head"><div class="eyebrow">Reading 02 · 2017</div><h2>The Pros and Cons of Youth Sports Aren't Only Physical</h2><p>By Dr. Marika Lindholm · 2017</p></div>
+ <div class="section"><h3>ARTICLE OVERVIEW</h3><p>This article explains that youth sports can shape children's mental and social development, not just their bodies. Sports may teach teamwork, resilience, self-regulation, and time management. However, pressure from coaches, parents, and unrealistic expectations can harm confidence and relationships. The key message is that sports should remain a positive and enjoyable experience.</p></div>
+ <div class="section"><h3>1. PRE-READING QUESTIONS</h3><ol><li>What can children learn from playing sports besides physical skills?</li><li>How can parents and coaches make sports stressful for young athletes?</li><li>Should winning be the most important goal in youth sports?</li></ol></div>
+ <div class="section"><h3>2. EXPECTATIONS</h3><ul><li>I expect the article to discuss both the positive and negative effects of youth sports.</li><li>I think it will explain how adults influence children's experiences.</li><li>I expect the author to argue that enjoyment and personal growth are more important than winning.</li></ul></div>
+ <div class="section"><h3>3. AUTHOR'S INFLUENCE</h3><p>Dr. Marika Lindholm writes from both professional and personal perspectives. Her background as a sociologist and her experience as a mother of young athletes help her discuss family relationships, coaching, and social pressure. This combination makes the article practical, while encouraging readers to consider the emotional effects of competition.</p></div>
+ <div class="section"><h3>4. IN-TEXT EVIDENCE LOG</h3>
+  <div class="quote"><h3>5. QUOTE 1</h3><blockquote>“What’s talked about less often are the psychological risks and benefits related to youth sports.”</blockquote><p><strong>Analysis:</strong> The article focuses on an often-overlooked side of sports: how they affect children's thoughts, feelings, and relationships.</p></div>
+  <div class="quote"><h3>6. QUOTE 2</h3><blockquote>“Who your child is as a person shouldn’t be tied closely to the ability to hit home runs or score touchdowns.”</blockquote><p><strong>Analysis:</strong> A child's value should not depend on sporting performance. This protects self-esteem when a child loses or makes mistakes.</p></div>
+  <div class="quote"><h3>7. QUOTE 3</h3><blockquote>“The best coaches inspire through positive reinforcement and role modeling, not harassment and bullying.”</blockquote><p><strong>Analysis:</strong> Good coaches guide and encourage young players instead of using fear or humiliation.</p></div>
+  <div class="quote"><h3>8. QUOTE 4</h3><blockquote>“Sports require effort and commitment, both traits that serve us well in adulthood.”</blockquote><p><strong>Analysis:</strong> Regular practice can teach responsibility, patience, and persistence that are useful later in life.</p></div>
+  <div class="quote"><h3>9. QUOTE 5</h3><blockquote>“Sports are supposed to be fun.”</blockquote><p><strong>Analysis:</strong> This short statement sums up the article's message: enjoyment should remain central to children's sports experiences.</p></div>
+ </div>
+ <div class="section"><h3>10. POST-READING REFLECTIONS</h3><p>I learned that sports are not automatically good or bad for every child. The way adults behave and the amount of pressure placed on young players can change the experience. Children need encouragement, fair treatment, and space to enjoy the game.</p></div>
+ <div class="section"><h3>11. THEMES</h3><ul><li>Self-esteem and personal identity.</li><li>Positive coaching and adult role models.</li><li>Teamwork, commitment, and resilience.</li><li>Competition, pressure, and healthy childhood development.</li></ul></div>
+ <div class="section"><h3>12. CHALLENGE TO THE TEXT</h3><ul><li>Children have different personalities, goals, and reactions to competition.</li><li>Some pressure can motivate athletes, but too much can be harmful; the article's ideas should not be applied in exactly the same way to every child.</li><li>Schools and clubs also need clear policies to prevent bullying and protect young players.</li></ul></div>
+ <div class="section"><h3>13. CONNECTION TO REAL LIFE</h3><p>At school, students may feel pressure to win or perform well in competitions. Parents and teachers can help by praising effort, improvement, and teamwork instead of only results. If a sport causes constant fear or unhappiness, it may be time to change the environment or try another activity.</p></div>
+ <div class="section"><h3>14. CHARACTER ANALYSIS SUMMARY</h3><p>As a nonfiction article, it focuses on groups rather than fictional characters. Dr. Marika Lindholm is the author and provides a sociological and parental viewpoint. Young athletes are the people most affected by the choices of adults. Parents and coaches can either support their confidence or create unhealthy pressure.</p></div>
+ <div class="section"><h3>15. FINAL REFLECTION</h3><p>Sports should help children grow, build friendships, and enjoy being active. Winning is only one part of the experience. A good sporting environment values effort, respect, safety, and each child's well-being.</p></div>
+ <button class="home-btn" onclick="showPage('home')">← Back to collection</button>
+</section>
+
+<section class="page" id="article3">
+ <div class="article-head"><div class="eyebrow">Reading 03 · 2022</div><h2>Training the GOAT</h2><p>By Jacqueline Pratt-Tuke · 2022</p></div>
+ <div class="section"><h3>ARTICLE OVERVIEW</h3><p>The article explores the relationship between Tom Brady and his trainer Alex Guerrero. Guerrero promotes a holistic approach that includes nutrition, hydration, exercise, massage, mental strength, and injury prevention. Brady has credited Guerrero as an important part of his long career. However, some medical professionals question claims about muscle “pliability” and point out that not all of Guerrero's methods have strong scientific support.</p></div>
+ <div class="section"><h3>1. PRE-READING QUESTIONS</h3><ol><li>What helps a professional athlete stay healthy over a long career?</li><li>Can nutrition, recovery, and mental preparation be as important as exercise?</li><li>Why should we check scientific evidence before accepting health claims?</li></ol></div>
+ <div class="section"><h3>2. EXPECTATIONS</h3><ul><li>I expect the article to explain how Alex Guerrero trains Tom Brady.</li><li>I expect to learn about the ideas behind holistic training and injury prevention.</li><li>I also expect different opinions about whether Guerrero's methods are scientifically reliable.</li></ul></div>
+ <div class="section"><h3>3. AUTHOR'S INFLUENCE</h3><p>Jacqueline Pratt-Tuke presents the relationship between a famous athlete and his trainer, while also including criticism from medical professionals. This helps readers see both the appeal and the controversy surrounding Guerrero's approach. The article's balanced structure encourages readers not to confuse a famous athlete's personal experience with scientific proof.</p></div>
+ <div class="section"><h3>4. IN-TEXT EVIDENCE LOG</h3>
+  <div class="quote"><h3>5. QUOTE 1</h3><blockquote>“Guerrero is both praised and critiqued.”</blockquote><p><strong>Analysis:</strong> This introduces the mixed response to Guerrero. Some people admire his work, while others question his methods and qualifications.</p></div>
+  <div class="quote"><h3>6. QUOTE 2</h3><blockquote>“Guerrero prioritizes injury prevention.”</blockquote><p><strong>Analysis:</strong> His approach focuses on keeping the body healthy and reducing the risk of injury, not only improving performance.</p></div>
+  <div class="quote"><h3>7. QUOTE 3</h3><blockquote>“Some medical professionals say that his focus on pliable muscles is not scientifically-based and has no proven results.”</blockquote><p><strong>Analysis:</strong> This is an important limitation. Readers should look for reliable research before treating a training claim as established fact.</p></div>
+  <div class="quote"><h3>8. QUOTE 4</h3><blockquote>“Brady has worked with Guerrero, who he calls his ‘body coach,’ since 2006.”</blockquote><p><strong>Analysis:</strong> Their long working relationship shows the trust Brady places in Guerrero's guidance.</p></div>
+  <div class="quote"><h3>9. QUOTE 5</h3><blockquote>“body coach”</blockquote><p><strong>Analysis:</strong> This phrase suggests that Guerrero's role goes beyond ordinary strength training and includes several aspects of physical care.</p></div>
+ </div>
+ <div class="section"><h3>10. POST-READING REFLECTIONS</h3><p>The article shows that an athlete's success may depend on many factors, including training, recovery, nutrition, and mindset. However, a method should not be considered scientifically proven just because a successful athlete uses it. Evidence and professional standards still matter.</p></div>
+ <div class="section"><h3>11. THEMES</h3><ul><li>Professional sports and long-term performance.</li><li>Holistic health, recovery, and injury prevention.</li><li>Trust between athletes and trainers.</li><li>Science, evidence, and disputed health claims.</li></ul></div>
+ <div class="section"><h3>12. CHALLENGE TO THE TEXT</h3><ul><li>Tom Brady's long career cannot be attributed to one trainer alone; genetics, skill, team support, and many other factors matter.</li><li>Personal success stories do not prove that a method works for everyone.</li><li>Claims about “pliability” should be judged using strong, independent scientific evidence.</li></ul></div>
+ <div class="section"><h3>13. CONNECTION TO REAL LIFE</h3><p>For students who exercise or play sports, the article is a reminder to balance training with sleep, nutrition, rest, and safe technique. We should be careful with health advice from social media and ask qualified professionals when necessary. A routine should be based on evidence and suited to the individual.</p></div>
+ <div class="section"><h3>14. CHARACTER ANALYSIS SUMMARY</h3><p>Tom Brady is the elite athlete whose long career gives the article its central example. Alex Guerrero is his trainer, known for a holistic approach to body care and injury prevention. Medical critics represent the need for scientific standards and careful evaluation. Jacqueline Pratt-Tuke guides readers through these different perspectives.</p></div>
+ <div class="section"><h3>15. FINAL REFLECTION</h3><p>I learned that long-term athletic success involves more than hard training. Recovery and healthy habits matter, but every method should be examined critically. We should respect experience while still asking for reliable evidence.</p></div>
+ <button class="home-btn" onclick="showPage('home')">← Back to collection</button>
+</section>
+
+<section class="page" id="article4">
+ <div class="article-head"><div class="eyebrow">Reading 04 · 2018</div><h2>Screen Addiction Among Teens: Is There Such A Thing?</h2><p>By Anya Kamenetz · 2018</p></div>
+ <div class="section"><h3>ARTICLE OVERVIEW</h3><p>The article examines whether heavy technology use among teenagers should be called an addiction. Experts disagree: technology addiction was not an official diagnosis in the DSM-5, although Internet Gaming Disorder was listed for further study. Some experts focus less on screen time itself and more on whether technology use harms school, sleep, relationships, and daily life. The article also notes that excessive use may sometimes be connected to other difficulties, such as anxiety, depression, or ADHD.</p></div>
+ <div class="section"><h3>1. PRE-READING QUESTIONS</h3><ol><li>How much time do teenagers spend using phones and other screens?</li><li>When does normal technology use become a problem?</li><li>Is it realistic for teenagers to avoid screens completely?</li></ol></div>
+ <div class="section"><h3>2. EXPECTATIONS</h3><ul><li>I expect the article to explain the debate about technology addiction.</li><li>I think it will describe signs that screen use is affecting everyday life.</li><li>I expect experts to suggest healthier habits instead of simply banning technology.</li></ul></div>
+ <div class="section"><h3>3. AUTHOR'S INFLUENCE</h3><p>Anya Kamenetz uses comments from researchers, clinicians, and technology critics to show that there is no single agreed answer. By presenting different expert opinions, she avoids treating every teenager's screen use as a medical disorder. Her reporting encourages readers to consider the effects of technology on real life, not just count hours on a screen.</p></div>
+ <div class="section"><h3>4. IN-TEXT EVIDENCE LOG</h3>
+  <div class="quote"><h3>5. QUOTE 1</h3><blockquote>“There is a fairly even split in the scientific community about whether ‘tech addiction’ is a real thing”</blockquote><p><strong>Analysis:</strong> Experts do not fully agree on the term. This reminds readers that the issue is complex and still debated.</p></div>
+  <div class="quote"><h3>6. QUOTE 2</h3><blockquote>“What matters most ... is your relationship to it”</blockquote><p><strong>Analysis:</strong> The effect of technology depends on how a person uses it and whether it interferes with important parts of life.</p></div>
+  <div class="quote"><h3>7. QUOTE 3</h3><blockquote>“fall behind in their social skills.”</blockquote><p><strong>Analysis:</strong> Too much time online may reduce opportunities to practise face-to-face communication.</p></div>
+  <div class="quote"><h3>8. QUOTE 4</h3><blockquote>“We feel the issue is best conceptualized as a ‘habit’ over an ‘addiction,’”</blockquote><p><strong>Analysis:</strong> Some experts prefer to focus on habits that can be changed instead of using a medical label for every problem.</p></div>
+  <div class="quote"><h3>9. QUOTE 5</h3><blockquote>“how do we keep people hooked.”</blockquote><p><strong>Analysis:</strong> This points to the design of digital platforms, which may encourage users to keep scrolling and return repeatedly.</p></div>
+ </div>
+ <div class="section"><h3>10. POST-READING REFLECTIONS</h3><p>I learned that screen time alone does not tell the whole story. Technology can help students study, communicate, and relax, but it becomes a concern when it regularly affects sleep, schoolwork, friendships, or mental well-being. The goal should be a healthy relationship with technology.</p></div>
+ <div class="section"><h3>11. THEMES</h3><ul><li>Teenagers and digital habits.</li><li>Mental health and social development.</li><li>The difference between heavy use and harmful use.</li><li>Technology design and personal responsibility.</li></ul></div>
+ <div class="section"><h3>12. CHALLENGE TO THE TEXT</h3><ul><li>Because the article reflects a debate, readers should not treat one expert's opinion as universal agreement.</li><li>Screen time can be necessary for education, work, and social connection, so a simple time limit may not suit everyone.</li><li>Problematic use may be a symptom of another difficulty, so it is important to understand the cause rather than blame the screen alone.</li></ul></div>
+ <div class="section"><h3>13. CONNECTION TO REAL LIFE</h3><p>Students can build healthier habits by turning off unnecessary notifications, keeping phones away during study time, and avoiding screens just before sleep. It is also useful to make time for exercise and face-to-face conversations. The aim is not to reject technology but to use it with purpose.</p></div>
+ <div class="section"><h3>14. CHARACTER ANALYSIS SUMMARY</h3><p>This article is nonfiction and features experts with different views. Michael Bishop, Nicholas Kardaras, Douglas Gentile, Maia Szalavitz, Tristan Harris, and Gabe Zichermann contribute perspectives on technology, habits, and mental health. Anya Kamenetz is the journalist who organizes these views and explains the debate to readers. Teenagers are the group whose daily experiences are at the centre of the discussion.</p></div>
+ <div class="section"><h3>15. FINAL REFLECTION</h3><p>Technology is a useful part of modern life, but we need to notice when our habits become unhealthy. Instead of judging people only by their screen time, we should look at how technology affects their lives and help them create better routines.</p></div>
+ <button class="home-btn" onclick="showPage('home')">← Back to collection</button>
+</section>
+
+<section class="page" id="article5">
+ <div class="article-head"><div class="eyebrow">Reading 05 · 2026</div><h2>How TikTok Changed Our Musical World</h2><p>By Gina Rich · 2026</p></div>
+ <div class="section"><h3>ARTICLE OVERVIEW</h3><p>The article explores how TikTok and other social platforms have changed the way music is discovered and promoted. Record labels increasingly pay attention to an artist's online following before listening to the music. Viral success, such as Lil Nas X's “Old Town Road,” shows the power of short-form video. However, artists may feel pressure to create constant online content, which can take time away from music and affect their well-being. The article also discusses disputes between Universal Music Group and TikTok over payments and AI-generated recordings.</p></div>
+ <div class="section"><h3>1. PRE-READING QUESTIONS</h3><ol><li>How do people discover new songs today?</li><li>Can a song become popular because of a short video?</li><li>Does social media help musicians, or does it create extra pressure?</li></ol></div>
+ <div class="section"><h3>2. EXPECTATIONS</h3><ul><li>I expect the article to explain how TikTok affects music promotion.</li><li>I think it will give examples of artists who became popular online.</li><li>I also expect it to discuss the pressure musicians face to post content regularly.</li></ul></div>
+ <div class="section"><h3>3. AUTHOR'S INFLUENCE</h3><p>Gina Rich uses examples, industry changes, and comments from people working in music to explain the shift in how artists are discovered. The article contrasts the older process of finding talent through demos and live performances with today's focus on social media metrics. By including both opportunities and problems, the author presents a balanced view of TikTok's influence.</p></div>
+ <div class="section"><h3>4. IN-TEXT EVIDENCE LOG</h3>
+  <div class="quote"><h3>5. QUOTE 1</h3><blockquote>“The first thing they said to us was ‘You guys need to be on TikTok,’”</blockquote><p><strong>Analysis:</strong> This shows that social media presence has become an early concern for some music industry professionals.</p></div>
+  <div class="quote"><h3>6. QUOTE 2</h3><blockquote>“They would make the decision based on the quality of the music,”</blockquote><p><strong>Analysis:</strong> This describes an older approach in which the music itself was the main factor in discovering and signing artists.</p></div>
+  <div class="quote"><h3>7. QUOTE 3</h3><blockquote>“most companies look at an artist’s social media following — primarily on TikTok and Instagram — before even listening to their music.”</blockquote><p><strong>Analysis:</strong> The quote highlights how online popularity can influence industry decisions before people assess the music.</p></div>
+  <div class="quote"><h3>8. QUOTE 4</h3><blockquote>“Artists may feel compelled to constantly create fresh content to avoid losing fans.”</blockquote><p><strong>Analysis:</strong> Artists may need to spend significant time making posts and videos to remain visible online.</p></div>
+  <div class="quote"><h3>9. QUOTE 5</h3><blockquote>“it’s not related to the creative musical aspect of it,”</blockquote><p><strong>Analysis:</strong> This expresses the concern that online promotion can take attention away from the creative work of making music.</p></div>
+ </div>
+ <div class="section"><h3>10. POST-READING REFLECTIONS</h3><p>The article made me realize that social media can open doors for musicians, especially independent artists who may not have access to traditional record labels. However, popularity online is not the same as musical quality. Artists should be able to create music without feeling that they must constantly entertain an algorithm.</p></div>
+ <div class="section"><h3>11. THEMES</h3><ul><li>Social media and music discovery.</li><li>Viral popularity and the changing music business.</li><li>Creative freedom and online promotion.</li><li>Artist well-being, payment, and platform responsibility.</li></ul></div>
+ <div class="section"><h3>12. CHALLENGE TO THE TEXT</h3><ul><li>Social media numbers are only one measure of an artist's reach; they do not always show musical skill or long-term potential.</li><li>TikTok can help new artists reach listeners directly, so its influence is not only negative.</li><li>The music industry is changing for many reasons, including streaming services and listener habits, not TikTok alone.</li></ul></div>
+ <div class="section"><h3>13. CONNECTION TO REAL LIFE</h3><p>Many students discover songs through TikTok, Instagram Reels, and short videos shared by friends. A short clip can introduce us to an artist we might never have found otherwise. At the same time, listeners can support musicians by exploring full songs and albums, buying official releases, and valuing creativity rather than judging artists only by follower counts.</p></div>
+ <div class="section"><h3>14. CHARACTER ANALYSIS SUMMARY</h3><p>This nonfiction article focuses on real people and organizations. Nils Vanderlip represents the experience of artists facing pressure to use TikTok. Damoyee highlights the effect that constant content creation can have on musicians. Lil Nas X is an example of viral music success. Universal Music Group represents the major record-label perspective in platform disputes. Gina Rich brings these voices together to explain the changing industry.</p></div>
+ <div class="section"><h3>15. FINAL REFLECTION</h3><p>TikTok has changed music by making discovery faster and giving more artists a chance to be heard. However, music should remain about creativity, not only numbers and trends. The best future for the industry will balance digital opportunities with fair treatment and respect for artists.</p></div>
+ <button class="home-btn" onclick="showPage('home')">← Back to collection</button>
+</section>
+</main>
+<footer>THE READING JOURNAL · GRADE 12E4 · 2026<br><span style="color:#d8c19b">Read carefully. Think critically. Reflect honestly.</span></footer>
+<script>
+function showPage(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+</script>
+</body>
+</html>
